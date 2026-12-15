@@ -1,0 +1,11 @@
+{
+  "title": "Version 1",
+  "description": "Easily transform design files into responsive mobile app screens, streamlining the development process for designers and developers alike.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

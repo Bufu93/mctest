@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { PageContent } from "./VersionPage";
-import { imgXIcon } from "./VersionPage";
+import { imgXIcon, imgImageSquare3 } from "./VersionPage";
 
 const imgServiceIcon = `${import.meta.env.BASE_URL}assets/e3949.svg`;
 const imgClinicIcon = `${import.meta.env.BASE_URL}assets/6e020.svg`;
@@ -195,11 +195,12 @@ function BottomSheet({
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex flex-col transition-all duration-300 ${open ? "pointer-events-auto" : "pointer-events-none"}`}
+      className={`fixed inset-0 z-50 flex flex-col transition-all duration-300 md:items-center md:justify-center md:p-6 ${open ? "pointer-events-auto" : "pointer-events-none"}`}
     >
+      <div className={`hidden md:block absolute inset-0 bg-black/40 transition-opacity duration-300 ${open ? "opacity-100" : "opacity-0"}`} />
       {/* Sheet */}
       <div
-        className={`relative bg-white w-full h-dvh flex flex-col transition-transform duration-300 ease-out ${open ? "translate-y-0" : "translate-y-full"}`}
+        className={`relative bg-white w-full h-dvh flex flex-col transition-transform duration-300 ease-out md:h-auto md:max-h-[80dvh] md:max-w-2xl md:rounded-[32px] md:shadow-2xl ${open ? "translate-y-0 md:opacity-100" : "translate-y-full md:opacity-0"}`}
       >
         {/* Close button — always visible */}
         <div className="flex-none flex items-center justify-end px-3 pt-4 pb-2">
@@ -620,8 +621,9 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
 
   return (
     <PageContent>
-      <section className="w-full px-4 max-w-2xl mx-auto">
-        <div className="flex flex-col gap-4 items-center w-full pt-[60px] pb-4 px-0">
+      <section className="w-full px-4 max-w-2xl md:max-w-6xl mx-auto">
+        <div className="flex flex-col gap-4 items-center w-full pt-[60px] pb-4 px-0 md:grid md:grid-cols-2 md:gap-16 md:items-center">
+          <div className="flex flex-col gap-4 items-center w-full md:items-start">
           {/* Title */}
           <h1
             className="font-bold text-[32px] md:text-[48px] leading-[1.25] text-black text-center tracking-[-0.6px] w-full"
@@ -865,15 +867,21 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
                 </button>
               )}
           </div>
+          </div>
+          <div className="hidden md:flex w-full">
+            <div className="aspect-square rounded-[42px] w-full bg-[#ebebeb] flex items-center justify-center overflow-hidden">
+              <img alt="" className="w-16 h-16 opacity-40" src={imgImageSquare3} />
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Quick Actions */}
-      <section className="w-full px-4 pb-[60px] max-w-2xl mx-auto">
+      <section className="w-full px-4 pb-[60px] max-w-2xl md:max-w-6xl mx-auto">
         <div className="flex flex-col gap-4">
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-4 md:grid md:grid-cols-3 md:items-stretch">
             {/* Top row — 2 cards */}
-            <div className="flex items-start gap-4">
+            <div className="flex items-start gap-4 md:contents">
               <div className="flex flex-1 flex-col items-end rounded-[32px] bg-white p-5">
                 <div className="flex w-full flex-col items-start justify-center gap-2">
                   <div className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-[12px] bg-[#f6f7f9]">
@@ -919,7 +927,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
 
           {/* "All routes" button */}
           <button
-            className="bg-[#eceef2] flex gap-1 items-center justify-center px-7 py-3.5 rounded-[18px] w-full hover:bg-[#e2e4e8] transition-colors"
+            className="bg-[#eceef2] flex gap-1 items-center justify-center px-7 py-3.5 rounded-[18px] w-full md:w-fit md:self-center hover:bg-[#e2e4e8] transition-colors"
             onClick={() => setSheetKind("routes")}
           >
             <span className="font-medium text-[16px] leading-[24px] text-black text-center" style={{ fontFamily: "Inter" }}>Все быстрые маршруты</span>

@@ -2,29 +2,29 @@ import { useState, useEffect } from "react";
 import { PageContent } from "./VersionPage";
 import { imgXIcon } from "./VersionPage";
 
-const imgServiceIcon = "/assets/e3949.svg";
-const imgClinicIcon = "/assets/6e020.svg";
-const imgSpecialistIcon = "/assets/0ea93.svg";
-const imgUserIcon = "/assets/79ae6.svg";
-const imgPersonIcon = "/assets/41cff.svg";
-const imgCalendarDots = "/assets/a2b9d.svg";
-const imgFlask = "/assets/b76e8.svg";
-const imgHandHeart = "/assets/62092.svg";
-const imgChevronRight = "/assets/99617.svg";
-const imgMagnifyingGlass = "/assets/e2169.svg";
-const imgFilter = "/assets/496b8.svg";
-const imgSpecialistPlaceholder = "/assets/516b7.svg";
-const imgExperience = "/assets/34911.svg";
-const imgSheetXIcon = "/assets/a4dce.svg";
-const imgRouteSpecialist = "/assets/f0181.svg";
-const imgRouteChevron = "/assets/44919.svg";
-const imgRouteAmbulance = "/assets/718a5.svg";
-const imgRouteSyringe = "/assets/2792c.svg";
-const imgRouteBarbell = "/assets/94ca8.svg";
-const imgRouteTooth = "/assets/b9f36.svg";
-const imgQuickSpecialist = "/assets/7bf61.svg";
-const imgQuickAmbulance = "/assets/d6f75.svg";
-const imgQuickFlask = "/assets/fa4c1.svg";
+const imgServiceIcon = `${import.meta.env.BASE_URL}assets/e3949.svg`;
+const imgClinicIcon = `${import.meta.env.BASE_URL}assets/6e020.svg`;
+const imgSpecialistIcon = `${import.meta.env.BASE_URL}assets/0ea93.svg`;
+const imgUserIcon = `${import.meta.env.BASE_URL}assets/79ae6.svg`;
+const imgPersonIcon = `${import.meta.env.BASE_URL}assets/41cff.svg`;
+const imgCalendarDots = `${import.meta.env.BASE_URL}assets/a2b9d.svg`;
+const imgFlask = `${import.meta.env.BASE_URL}assets/b76e8.svg`;
+const imgHandHeart = `${import.meta.env.BASE_URL}assets/62092.svg`;
+const imgChevronRight = `${import.meta.env.BASE_URL}assets/99617.svg`;
+const imgMagnifyingGlass = `${import.meta.env.BASE_URL}assets/e2169.svg`;
+const imgFilter = `${import.meta.env.BASE_URL}assets/496b8.svg`;
+const imgSpecialistPlaceholder = `${import.meta.env.BASE_URL}assets/516b7.svg`;
+const imgExperience = `${import.meta.env.BASE_URL}assets/34911.svg`;
+const imgSheetXIcon = `${import.meta.env.BASE_URL}assets/a4dce.svg`;
+const imgRouteSpecialist = `${import.meta.env.BASE_URL}assets/f0181.svg`;
+const imgRouteChevron = `${import.meta.env.BASE_URL}assets/44919.svg`;
+const imgRouteAmbulance = `${import.meta.env.BASE_URL}assets/718a5.svg`;
+const imgRouteSyringe = `${import.meta.env.BASE_URL}assets/2792c.svg`;
+const imgRouteBarbell = `${import.meta.env.BASE_URL}assets/94ca8.svg`;
+const imgRouteTooth = `${import.meta.env.BASE_URL}assets/b9f36.svg`;
+const imgQuickSpecialist = `${import.meta.env.BASE_URL}assets/7bf61.svg`;
+const imgQuickAmbulance = `${import.meta.env.BASE_URL}assets/d6f75.svg`;
+const imgQuickFlask = `${import.meta.env.BASE_URL}assets/fa4c1.svg`;
 
 const services = [
   "Консультация аллерголога первичная в амбулатории",
@@ -691,7 +691,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
                     className="flex min-w-0 flex-1 items-center gap-3 text-left"
                     onClick={() => setSheetKind("service")}
                   >
-                    <img alt="" className="h-6 w-6 shrink-0" src="/assets/5df9c.svg" />
+                    <img alt="" className="h-6 w-6 shrink-0" src={`${import.meta.env.BASE_URL}assets/5df9c.svg`} />
                     <span className="flex min-w-0 flex-1 flex-col items-start justify-center">
                       <span
                         className="w-full truncate text-[12px] font-normal leading-[18px] text-[#69788e]"
@@ -718,7 +718,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
                     }}
                     aria-label="Очистить выбранную услугу"
                   >
-                    <img alt="" className="h-2 w-2" src="/assets/56290.svg" />
+                    <img alt="" className="h-2 w-2" src={`${import.meta.env.BASE_URL}assets/56290.svg`} />
                   </button>
                 </div>
               ) : (
@@ -772,7 +772,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
                       }}
                       aria-label="Очистить выбранные клиники"
                     >
-                      <img alt="" className="h-2 w-2" src="/assets/56290.svg" />
+                      <img alt="" className="h-2 w-2" src={`${import.meta.env.BASE_URL}assets/56290.svg`} />
                     </button>
                   </div>
                 ) : (
@@ -830,7 +830,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
                       onClick={() => setSelectedAppointment(null)}
                       aria-label="Очистить выбранного специалиста"
                     >
-                      <img alt="" className="h-2 w-2" src="/assets/56290.svg" />
+                      <img alt="" className="h-2 w-2" src={`${import.meta.env.BASE_URL}assets/56290.svg`} />
                     </button>
                   </div>
                 ) : (
@@ -877,7 +877,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
               <div className="flex flex-1 flex-col items-end rounded-[32px] bg-white p-5">
                 <div className="flex w-full flex-col items-start justify-center gap-2">
                   <div className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-[12px] bg-[#f6f7f9]">
-                    <img alt="" src={progressiveServiceSelection ? "/assets/bc0ba.svg" : imgQuickSpecialist} />
+                    <img alt="" src={progressiveServiceSelection ? `${import.meta.env.BASE_URL}assets/bc0ba.svg` : imgQuickSpecialist} />
                   </div>
                   <p
                     className="w-full text-[16px] font-medium leading-6 text-black"

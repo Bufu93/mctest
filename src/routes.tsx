@@ -1,11 +1,11 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import Root from "./Root";
 import Home from "./pages/Home";
 import Version2 from "./pages/Version2";
 import Version3 from "./pages/Version3";
 import Version4 from "./pages/Version4";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     path: "/",
     Component: Root,

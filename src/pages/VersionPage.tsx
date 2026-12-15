@@ -17,7 +17,7 @@ export function useInView(threshold = 0.15) {
   return { ref, inView };
 }
 
-export const assetPathPrefix = "/assets";
+export const assetPathPrefix = `${import.meta.env.BASE_URL}assets`;
 export const imgYoutubeLogo = `${assetPathPrefix}/80843.svg`;
 export const imgWhatsappLogo = `${assetPathPrefix}/6cc64.svg`;
 export const imgTelegramLogo = `${assetPathPrefix}/9c509.svg`;
@@ -33,8 +33,8 @@ export const imgSignIn = `${assetPathPrefix}/15f58.svg`;
 export const imgList = `${assetPathPrefix}/e17af.svg`;
 export const imgImageSquare2 = `${assetPathPrefix}/c9090.svg`;
 export const imgImageSquare3 = `${assetPathPrefix}/c3c9a.svg`;
-export const imgXIcon = "/assets/67529.svg";
-export const imgSearchMenu = "/assets/fd9a0.svg";
+export const imgXIcon = `${import.meta.env.BASE_URL}assets/67529.svg`;
+export const imgSearchMenu = `${import.meta.env.BASE_URL}assets/fd9a0.svg`;
 
 export const menuItems = [
   { label: "Version 1", to: "/" },
@@ -303,7 +303,7 @@ export function PageContent({ children }: { children?: React.ReactNode }) {
       {/* Sticky bottom bar */}
       <div className={`fixed bottom-0 left-0 w-full z-40 flex flex-col items-end pb-8 px-4 gap-3 transition-all duration-300 pointer-events-none ${menuOpen ? "opacity-0 pointer-events-none" : ""}`}>
         <button className={`bg-white border border-[#f4f4f4] drop-shadow-[0px_4px_4px_rgba(0,0,0,0.1)] flex items-center justify-center p-[10px] rounded-[18px] w-[52px] h-[52px] hover:opacity-80 pointer-events-auto transition-all duration-300 ${!ctaVisible ? "fixed bottom-8 right-4 z-50" : ""}`}>
-          <img alt="Chat" className="w-6 h-6" src="/assets/32b79.svg" />
+          <img alt="Chat" className="w-6 h-6" src={`${import.meta.env.BASE_URL}assets/32b79.svg`} />
         </button>
         <button
           onClick={scrollToHero}

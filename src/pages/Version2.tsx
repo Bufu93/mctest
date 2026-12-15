@@ -620,7 +620,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
 
   return (
     <PageContent>
-      <section className="w-full px-4">
+      <section className="w-full px-4 max-w-2xl mx-auto">
         <div className="flex flex-col gap-4 items-center w-full pt-[60px] pb-4 px-0">
           {/* Title */}
           <h1
@@ -869,7 +869,7 @@ export default function Version2({ progressiveServiceSelection = false }: { prog
       </section>
 
       {/* Quick Actions */}
-      <section className="w-full px-4 pb-[60px]">
+      <section className="w-full px-4 pb-[60px] max-w-2xl mx-auto">
         <div className="flex flex-col gap-4">
           <div className="flex flex-col gap-4">
             {/* Top row — 2 cards */}

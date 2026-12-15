@@ -344,7 +344,7 @@ export default function Home() {
         </button>
         {/* CTA button */}
         <button
-          className={`bg-black flex items-center justify-center px-7 py-3.5 rounded-[18px] w-full hover:opacity-90 transition-all duration-300 pointer-events-auto ${ctaVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"}`}
+          className={`bg-black flex items-center justify-center px-7 py-3.5 rounded-[18px] w-full md:max-w-2xl md:self-center hover:opacity-90 transition-all duration-300 pointer-events-auto ${ctaVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"}`}
         >
           <span className="font-medium text-[16px] leading-[24px] text-white text-center" style={{ fontFamily: "Inter" }}>Записаться онлайн</span>
         </button>
@@ -406,14 +406,14 @@ export default function Home() {
 
       {/* Advantages */}
       <section className="w-full">
-        <div className="w-full px-4 pb-0 flex flex-col gap-x-8 gap-y-4">
+        <div className="max-w-6xl mx-auto px-4 pb-0 flex flex-col gap-x-8 gap-y-4">
           <h2
             className="font-semibold text-[28px] md:text-[32px] leading-[36px] text-black text-center tracking-[-0.4px]"
             style={{ fontFamily: "Inter" }}
           >
             Медицинский центр<br />XXI век это
           </h2>
-          <div className="flex flex-col gap-4 items-stretch pt-4">
+          <div className="flex flex-col md:grid md:grid-cols-3 gap-4 items-stretch pt-4">
             <AdvantageCard title="Свой врач" desc="Поможем найти специалиста, которому вы сможете доверять." />
             <AdvantageCard title="Всё рядом" desc="Врачи, анализы и диагностика в одном месте." />
             <AdvantageCard title="Удобно" desc="Выбирайте филиал и время, которые подходят именно вам." />
@@ -437,7 +437,7 @@ export default function Home() {
             {symptoms.map((label) => (
               <button
                 key={label}
-                className="bg-white flex items-center justify-center px-5 py-4 rounded-full hover:bg-gray-50 transition-colors cursor-pointer w-full"
+                className="bg-white flex items-center justify-center px-5 py-4 rounded-full hover:bg-gray-50 transition-colors cursor-pointer w-full md:w-auto"
               >
                 <p className="font-semibold text-[18px] md:text-[20px] leading-[28px] text-black whitespace-nowrap" style={{ fontFamily: "Inter" }}>
                   {label}
